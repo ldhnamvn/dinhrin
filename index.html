@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HỦ TIẾU MỰC - CHÁO HÀO ANH TUẤN - CHI NHÁNH 39 Hoa Sứ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+        
+        .rating {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 1rem 0;
+        }
+        
+        .stars {
+            color: #ffd700;
+            font-size: 1.5rem;
+        }
+        
+        .rating-number {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        .main-content {
+            padding: 3rem 0;
+        }
+        
+        .info-section {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            color: #ee5a24;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .info-icon {
+            font-size: 2rem;
+            color: #ff6b6b;
+        }
+        
+        .info-text h3 {
+            color: #333;
+            margin-bottom: 0.3rem;
+        }
+        
+        .status {
+            background: #d4edda;
+            color: #155724;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+        
+        .price-range {
+            background: #fff3cd;
+            color: #856404;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+        
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 0.5rem;
+        }
+        
+        .service-tag {
+            background: #cce5ff;
+            color: #004085;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.9rem;
+        }
+        
+        .cta-section {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+            color: white;
+            margin: 3rem 0;
+            border-radius: 15px;
+        }
+        
+        .cta-title {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn-call {
+            background: #2ecc71;
+            color: white;
+        }
+        
+        .btn-facebook {
+            background: #3b5998;
+            color: white;
+        }
+        
+        footer {
+            background: #343a40;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .contact-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>HỦ TIẾU MỰC - CHÁO HÀO ANH TUẤN</h1>
+            <p class="subtitle">CHI NHÁNH 39 Hoa Sứ</p>
+            <div class="rating">
+                <div class="stars">★★★★★</div>
+                <span class="rating-number">4,8/5 (97 đánh giá)</span>
+            </div>
+        </div>
+    </header>
+    
+    <div class="container main-content">
+        <section class="info-section">
+            <h2 class="section-title">Thông Tin Quán</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h3>Địa Chỉ</h3>
+                        <p>39 Hoa Sứ, Phường 7, Phú Nhuận, Thành phố Hồ Chí Minh, Việt Nam</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">📱</div>
+                    <div class="info-text">
+                        <h3>Điện Thoại</h3>
+                        <p>+84 903 893 997</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">💰</div>
+                    <div class="info-text">
+                        <h3>Mức Giá</h3>
+                        <p>1 - 100.000 đ/người</p>
+                        <span class="price-range">Giá hợp lý, phù hợp với mọi đối tượng</span>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">🕒</div>
+                    <div class="info-text">
+                        <h3>Thời Gian Hoạt Động</h3>
+                        <p>Đang mở cửa - Đóng cửa vào 22:00</p>
+                        <span class="status">Hiện đang mở cửa</span>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">🍽️</div>
+                    <div class="info-text">
+                        <h3>Dịch Vụ</h3>
+                        <p>Đa dạng hình thức phục vụ</p>
+                        <div class="services">
+                            <span class="service-tag">Ăn tại chỗ</span>
+                            <span class="service-tag">Mua hàng ngay trên xe</span>
+                            <span class="service-tag">Giao hàng gián tiếp</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="cta-section">
+            <h2 class="cta-title">Liên Hệ Với Chúng Tôi</h2>
+            <p>Đặt bàn hoặc gọi món ngay hôm nay!</p>
+            <div class="contact-buttons">
+                <a href="tel:+84903893997" class="btn btn-call">
+                    📞 Gọi điện ngay
+                </a>
+                <a href="https://facebook.com" target="_blank" class="btn btn-facebook">
+                    👤 Trang Facebook
+                </a>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 HỦ TIẾU MỰC - CHÁO HÀO ANH TUẤN. Tất cả các quyền được bảo lưu.</p>
+            <p>Chi nhánh: 39 Hoa Sứ, Phường 7, Phú Nhuận, TP. Hồ Chí Minh</p>
+        </div>
+    </footer>
+</body>
+</html>
